@@ -393,7 +393,7 @@
       "intro": "娛樂場所與戶外活動的安全，以及有證據支持的減壓方式。",
       "order": 39,
       "group": "living",
-      "status": "planned"
+      "status": "writing"
     },
     {
       "id": "myths",
@@ -7756,6 +7756,30 @@
           "title": "Trauer JM, Qian MY, Doyle JS, Rajaratnam SM, Cunnington D. Cognitive Behavioral Therapy for Chronic Insomnia: A Systematic Review and Meta-analysis. Ann Intern Med. 2015. doi:10.7326/M14-2841",
           "url": "https://doi.org/10.7326/M14-2841",
           "type": "期刊",
+          "checked": "2026-12-02"
+        }
+      ],
+      "status": "draft",
+      "updated": "2026-12-02"
+    },
+    {
+      "id": "leisure-001",
+      "chapter": "leisure",
+      "title": "去國家公園的生態保護區要先向國家公園管理處申請許可；在國家公園內也不能採花、亂丟垃圾或把車開進規定以外的地區",
+      "cost": {
+        "money": "不花錢",
+        "time": "估計申請前置數天",
+        "effort": "低"
+      },
+      "plain": "排登山或生態旅遊行程時，先查路線是否經過生態保護區，提早申請。",
+      "benefit": "國家公園法第 19 條：「進入生態保護區者，應經國家公園管理處之許可。」第 13 條：國家公園區域內禁止焚燬草木或引火整地、狩獵動物或捕捉魚類、污染水質或空氣、採折花木、在樹木岩石及標示牌刻字或圖形、任意拋棄果皮紙屑或其他污物、將車輛開進規定以外之地區等行為。第 25、26 條：違反上述規定者，可處罰鍰；第 25 條所列情節重大致引起嚴重損害者，可處 1 年以下有期徒刑、拘役或罰金。（民國 99 年 12 月 8 日修正版，2026-12-02 查證）",
+      "evidence": "A",
+      "caveats": "國家公園法條文的罰鍰與罰金金額寫的是「一千元以下」，這部法律制定較早，金額是否需依其他法規換算，這次沒有查證，所以本條不寫金額。申請時程依各國家公園管理處規定，cost.time 是估計。登山安全與入山證另有規定，請洽各國家公園管理處或諮詢專業人士。法令可能修正，以全國法規資料庫的最新條文為準。",
+      "sources": [
+        {
+          "title": "全國法規資料庫：國家公園法（修正日期 民國 99 年 12 月 08 日）",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070105",
+          "type": "法規",
           "checked": "2026-12-02"
         }
       ],
