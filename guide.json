@@ -213,7 +213,7 @@
       "intro": "學歷、證照與職訓的投資報酬，以及有證據支持的學習方法。",
       "order": 19,
       "group": "work",
-      "status": "planned"
+      "status": "writing"
     },
     {
       "id": "after-18",
@@ -7525,15 +7525,63 @@
         "time": "不花時間",
         "effort": "低"
       },
-      "plain": "勞退是存在你個人帳戶的錢，換工作也會跟著你；自提可以節稅，但到請領年齡前原則上不能領出。",
+      "plain": "雇主提繳是法定義務，不是從你的薪水扣；自提部分不計入當年度薪資所得課稅。",
       "benefit": "勞工退休金條例第 14 條第 1 項：雇主應為適用本條例之勞工負擔提繳之退休金，不得低於勞工每月工資 6%；第 3 項：適用人員得在其每月工資 6% 範圍內自願提繳退休金，其自願提繳之退休金，不計入提繳年度薪資所得課稅。（民國 108 年 5 月 15 日修正版，2026-12-02 查證）",
       "evidence": "A",
-      "caveats": "plain 的「到請領年齡前原則上不能領出」與「跟著你」是依勞退個人專戶制度的一般說明，第 14 條本身沒有寫，請領條件規定在同條例第 24 條等，本條未讀。是否自提請依財務狀況決定，可諮詢勞保局或財務專業人士。法令可能修正，以全國法規資料庫的最新條文為準。",
+      "caveats": "請領條件規定在同條例其他條文，本條未讀。是否自提請依財務狀況決定，可諮詢勞保局或財務專業人士。法令可能修正，以全國法規資料庫的最新條文為準。",
       "sources": [
         {
           "title": "全國法規資料庫：勞工退休金條例（修正日期 民國 108 年 05 月 15 日）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030020",
           "type": "法規",
+          "checked": "2026-12-02"
+        }
+      ],
+      "status": "draft",
+      "updated": "2026-12-02"
+    },
+    {
+      "id": "skills-001",
+      "chapter": "skills",
+      "title": "讀書或學新技能時，多用「自我測驗」和「分散練習」，少靠重讀和畫重點",
+      "cost": {
+        "money": "不花錢",
+        "time": "與原本讀書時間相同",
+        "effort": "中"
+      },
+      "plain": "把時間拿來做題目、自己考自己，並把練習分散到不同天，比反覆重讀或畫螢光筆更有效。",
+      "benefit": "Dunlosky 等人 2013 年的文獻回顧評估 10 種學習技巧：練習測驗（practice testing）與分散練習（distributed practice）被評為高效用，因為對不同年齡與能力的學習者都有益處，並在多種測驗與實際教育情境中提升表現；摘要、畫重點、關鍵字記憶法、文字意象法與重讀被評為低效用。（2026-12-02 查證摘要）",
+      "evidence": "B",
+      "caveats": "這是研究者整理既有研究的評估，不是單一的大型隨機試驗；效果可能因科目與學習者而異。有學習障礙或注意力問題的人，學習方法請諮詢醫師或特教等專業人士。",
+      "sources": [
+        {
+          "title": "Dunlosky J, Rawson KA, Marsh EJ, Nathan MJ, Willingham DT. Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology. Psychol Sci Public Interest. 2013. doi:10.1177/1529100612453266",
+          "url": "https://doi.org/10.1177/1529100612453266",
+          "type": "期刊",
+          "checked": "2026-12-02"
+        }
+      ],
+      "status": "draft",
+      "updated": "2026-12-02"
+    },
+    {
+      "id": "skills-002",
+      "chapter": "skills",
+      "title": "不必花錢做「學習風格」測驗：沒有足夠證據支持依學習風格調整教學方式能提升學習成效",
+      "cost": {
+        "money": "省下測驗或課程費用",
+        "time": "不花時間",
+        "effort": "低"
+      },
+      "plain": "人會有偏好的學習方式，但研究幾乎找不到「照風格教就學得更好」的證據，資源可以用在有證據的方法上。",
+      "benefit": "Pashler 等人 2008 年的文獻回顧：人們會表達自己偏好的資訊呈現方式，但幾乎沒有證據（virtually no evidence）支持依學習風格調整教學、能讓不同風格的人各自學得更好的交互作用；作者結論是目前沒有足夠證據基礎支持在一般教育中納入學習風格評估。（2026-12-02 查證摘要）",
+      "evidence": "B",
+      "caveats": "作者也指出，許多版本的學習風格理論根本還沒被以適當方法測試過，不能說已全部被否定；這是證據有限的議題。孩子的學習困難，請諮詢老師、醫師或特教等專業人士。",
+      "sources": [
+        {
+          "title": "Pashler H, McDaniel M, Rohrer D, Bjork R. Learning Styles: Concepts and Evidence. Psychol Sci Public Interest. 2008. doi:10.1111/j.1539-6053.2009.01038.x",
+          "url": "https://doi.org/10.1111/j.1539-6053.2009.01038.x",
+          "type": "期刊",
           "checked": "2026-12-02"
         }
       ],
