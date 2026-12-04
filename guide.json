@@ -3640,23 +3640,23 @@
           "title": "全國法規資料庫：所得稅法（修正日期 2026-09-11）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部：114年度所得稅結算申報期間為115年5月1日至6月1日（發布日期 2026-04-19）",
           "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=7a895732758945b8a1b80995c9ebc87b",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部：公告115年度綜合所得稅及所得基本稅額相關免稅額、扣除額、課稅級距及計算退職所得定額免稅之金額（發布日期 2025-11-27）",
           "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=34b463dc8f1b49f29d440d92a6fd5139",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         }
       ],
-      "status": "draft",
-      "updated": "2026-12-02"
+      "status": "reviewed",
+      "updated": "2026-12-05"
     },
     {
       "id": "tax-002",
@@ -3676,34 +3676,34 @@
           "title": "全國法規資料庫：所得稅法（修正日期 2026-09-11）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部：114 年度綜合所得稅結算申報書說明（一、什麼人應該辦理綜合所得稅結算申報）",
           "url": "https://download.tax.nat.gov.tw/irx/doc/114%E5%B9%B4%E5%BA%A6%E7%B6%9C%E5%90%88%E6%89%80%E5%BE%97%E7%A8%85%E7%B5%90%E7%AE%97%E7%94%B3%E5%A0%B1%E6%9B%B8%E8%AA%AA%E6%98%8E.pdf",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部稅務入口網：1303 綜合所得稅納稅義務人在何種情形下，可以免辦結算申報？（更新日期 2021-10-08）",
           "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/file-procedure/08bWWON",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部臺北國稅局：免稅額及扣除額等（114 年度，更新日期 2025-12-10）",
           "url": "https://www.ntbt.gov.tw/multiplehtml/f4e3899a499b4f05821af5a5afadd2f5",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         }
       ],
-      "status": "draft",
-      "updated": "2026-12-02"
+      "status": "reviewed",
+      "updated": "2026-12-05"
     },
     {
       "id": "tax-003",
       "chapter": "tax",
-      "title": "115 年度所得（116 年 5 月申報）：每人免稅額 10.1 萬元（未成年子女與 70 歲以上者 15.15 萬元）、標準扣除額單身 13.6 萬元、薪資所得特別扣除額每人最多 22.7 萬元",
+      "title": "115 年度所得（116 年 5 月申報）：每人免稅額 10.1 萬元（受扶養未成年子女，以及年滿 70 歲的本人、配偶與受扶養直系尊親屬 15.15 萬元）、標準扣除額單身 13.6 萬元、薪資所得特別扣除額每人最多 22.7 萬元",
       "cost": {
         "money": "不花錢",
         "time": "估計看一次公告，約 10 分鐘",
@@ -3718,40 +3718,40 @@
           "title": "行政院公報：財政部公告 115 年度綜合所得稅免稅額、標準扣除額、薪資所得特別扣除額、身心障礙特別扣除額、課稅級距及計算退職所得定額免稅之金額（2025-11-27，台財稅字第11404664070號）",
           "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031224/ch04/type3/gov30/num12/Eg.htm",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部臺北國稅局：115年度綜合所得稅未成年子女之免稅額已提高50%，並放寬部分社會保險費列舉扣除規定，以減輕租稅負擔（更新日期 2026-10-20）",
           "url": "https://www.ntbt.gov.tw/singlehtml/41ae3594197f4f69b47753ce08188516?cntId=87c980537570418490d94eddfaa830f3",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部：公告115年度綜合所得稅及所得基本稅額相關免稅額、扣除額、課稅級距及計算退職所得定額免稅之金額（發布日期 2025-11-27）",
           "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=34b463dc8f1b49f29d440d92a6fd5139",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部臺北國稅局：免稅額及扣除額等（114 年度，更新日期 2025-12-10）",
           "url": "https://www.ntbt.gov.tw/multiplehtml/f4e3899a499b4f05821af5a5afadd2f5",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "全國法規資料庫：所得稅法（修正日期 2026-09-11）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         }
       ],
-      "status": "draft",
-      "updated": "2026-12-02"
+      "status": "reviewed",
+      "updated": "2026-12-05"
     },
     {
       "id": "tax-004",
       "chapter": "tax",
-      "title": "標準扣除額和列舉扣除額只能擇一；列舉項目加總超過標準扣除額，才值得附收據列舉",
+      "title": "標準扣除額和列舉扣除額只能擇一；列舉項目加總超過標準扣除額，選列舉才能節稅",
       "cost": {
         "money": "不花錢",
         "time": "估計整理醫療、保險、房貸利息、捐贈收據，約 1 到 2 小時",
@@ -3766,31 +3766,31 @@
           "title": "全國法規資料庫：所得稅法（修正日期 2026-09-11）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部臺北國稅局：115年度綜合所得稅未成年子女之免稅額已提高50%，並放寬部分社會保險費列舉扣除規定，以減輕租稅負擔（更新日期 2026-10-20）",
           "url": "https://www.ntbt.gov.tw/singlehtml/41ae3594197f4f69b47753ce08188516?cntId=87c980537570418490d94eddfaa830f3",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部稅務入口網：節稅手冊 個人綜合所得稅 伍、扣除額篇（以 114 年度為例，更新日期 2026-10-07）",
           "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-saving-manual/national/individual-income-tax/k2Jbgrp",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部臺北國稅局：免稅額及扣除額等（114 年度，更新日期 2025-12-10）",
           "url": "https://www.ntbt.gov.tw/multiplehtml/f4e3899a499b4f05821af5a5afadd2f5",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "行政院公報：財政部公告 115 年度綜合所得稅免稅額、標準扣除額、薪資所得特別扣除額、身心障礙特別扣除額、課稅級距及計算退職所得定額免稅之金額（2025-11-27，台財稅字第11404664070號）",
           "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031224/ch04/type3/gov30/num12/Eg.htm",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "全國法規資料庫：所得稅法 沿革",
@@ -3799,8 +3799,8 @@
           "checked": "2026-12-02"
         }
       ],
-      "status": "draft",
-      "updated": "2026-12-02"
+      "status": "reviewed",
+      "updated": "2026-12-05"
     },
     {
       "id": "tax-005",
@@ -3811,7 +3811,7 @@
         "time": "估計整理一年的醫療收據與理賠紀錄，約 1 小時",
         "effort": "低"
       },
-      "plain": "採列舉扣除時，醫藥及生育費沒有金額上限，但收款的醫院診所要符合資格，而且已經拿到保險給付的金額要先扣掉，否則會被剔除。",
+      "plain": "採列舉扣除時，醫藥及生育費沒有金額上限，但收款的醫院診所要符合條文列的資格；已經拿到保險給付的部分，依條文不得扣除。",
       "benefit": "《所得稅法》（2026-09-11 修正版）第 17 條第 1 項第 2 款第 2 目之 3：「納稅義務人、配偶或受扶養親屬之醫藥費及生育費，以付與公立醫院、全民健康保險特約醫療院、所，或經財政部認定其會計紀錄完備正確之醫院者為限。但受有保險給付部分，不得扣除。」臺北國稅局 114 年度說明另寫明：因身心失能無力自理生活而需長期照護者，付與公立醫院、全民健康保險特約或其他合法醫院及診所之醫藥費，得依法扣除。財政部稅務入口網（以 114 年度為例）：醫藥及生育費「核實認列無金額限制」，證明文件為有填具擡頭之單據正本或相關證明文件。",
       "evidence": "A",
       "caveats": "只有選擇列舉扣除的人才用得到，列舉合計沒有超過標準扣除額時（見 tax-004），單獨整理醫藥費沒有節稅效果。依稅務入口網，國稅局在申報期間提供的扣除額查詢資料包含部分醫藥及生育費，依查詢資料申報者可免附單據，查詢資料以外的醫藥費仍要附單據。哪些醫院屬於「經財政部認定其會計紀錄完備正確之醫院」，以國稅局公布的名單為準。醫療行為本身的選擇請先問醫師，不要為了節稅改變就醫方式。法令可能修正，以全國法規資料庫的最新條文與財政部當年度公告為準。個案請諮詢所轄國稅局或會計師、記帳士等專業人士。",
@@ -3820,23 +3820,23 @@
           "title": "全國法規資料庫：所得稅法（修正日期 2026-09-11）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部臺北國稅局：免稅額及扣除額等（114 年度，更新日期 2025-12-10）",
           "url": "https://www.ntbt.gov.tw/multiplehtml/f4e3899a499b4f05821af5a5afadd2f5",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部稅務入口網：節稅手冊 個人綜合所得稅 伍、扣除額篇（以 114 年度為例，更新日期 2026-10-07）",
           "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-saving-manual/national/individual-income-tax/k2Jbgrp",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         }
       ],
-      "status": "draft",
-      "updated": "2026-12-02"
+      "status": "reviewed",
+      "updated": "2026-12-05"
     },
     {
       "id": "tax-006",
@@ -3856,29 +3856,29 @@
           "title": "全國法規資料庫：所得稅法（修正日期 2026-09-11）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部稅務入口網：節稅手冊 個人綜合所得稅 伍、扣除額篇（以 114 年度為例，更新日期 2026-10-07）",
           "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-saving-manual/national/individual-income-tax/k2Jbgrp",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部臺北國稅局：免稅額及扣除額等（114 年度，更新日期 2025-12-10）",
           "url": "https://www.ntbt.gov.tw/multiplehtml/f4e3899a499b4f05821af5a5afadd2f5",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部：公告115年度綜合所得稅及所得基本稅額相關免稅額、扣除額、課稅級距及計算退職所得定額免稅之金額（發布日期 2025-11-27）",
           "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=34b463dc8f1b49f29d440d92a6fd5139",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         }
       ],
-      "status": "draft",
-      "updated": "2026-12-02"
+      "status": "reviewed",
+      "updated": "2026-12-05"
     },
     {
       "id": "tax-007",
@@ -3898,23 +3898,23 @@
           "title": "全國法規資料庫：所得稅法（修正日期 2026-09-11）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部臺北國稅局：免稅額及扣除額等（114 年度，更新日期 2025-12-10）",
           "url": "https://www.ntbt.gov.tw/multiplehtml/f4e3899a499b4f05821af5a5afadd2f5",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部稅務入口網：節稅手冊 個人綜合所得稅 伍、扣除額篇（以 114 年度為例，更新日期 2026-10-07）",
           "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-saving-manual/national/individual-income-tax/k2Jbgrp",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         }
       ],
-      "status": "draft",
-      "updated": "2026-12-02"
+      "status": "reviewed",
+      "updated": "2026-12-05"
     },
     {
       "id": "tax-008",
@@ -3934,29 +3934,29 @@
           "title": "全國法規資料庫：所得稅法（修正日期 2026-09-11）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部臺北國稅局：免稅額及扣除額等（114 年度，更新日期 2025-12-10）",
           "url": "https://www.ntbt.gov.tw/multiplehtml/f4e3899a499b4f05821af5a5afadd2f5",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部稅務入口網：節稅手冊 個人綜合所得稅 伍、扣除額篇（以 114 年度為例，更新日期 2026-10-07）",
           "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-saving-manual/national/individual-income-tax/k2Jbgrp",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部賦稅署：立法院三讀通過「所得稅法第17條條文修正草案」（長期照顧特別扣除額，發布日期 2025-12-09）",
           "url": "https://www.dot.gov.tw/singlehtml/ch26?cntId=eb1dfc94b32a406ab6a4b40f084d451b",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         }
       ],
-      "status": "draft",
-      "updated": "2026-12-02"
+      "status": "reviewed",
+      "updated": "2026-12-05"
     },
     {
       "id": "tax-009",
@@ -3976,23 +3976,23 @@
           "title": "全國法規資料庫：所得稅法（修正日期 2026-09-11）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部臺北國稅局：免稅額及扣除額等（114 年度，更新日期 2025-12-10）",
           "url": "https://www.ntbt.gov.tw/multiplehtml/f4e3899a499b4f05821af5a5afadd2f5",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部稅務入口網：節稅手冊 個人綜合所得稅 伍、扣除額篇（以 114 年度為例，更新日期 2026-10-07）",
           "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-saving-manual/national/individual-income-tax/k2Jbgrp",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         }
       ],
-      "status": "draft",
-      "updated": "2026-12-02"
+      "status": "reviewed",
+      "updated": "2026-12-05"
     },
     {
       "id": "tax-010",
@@ -4012,11 +4012,11 @@
           "title": "全國法規資料庫：所得稅法（修正日期 2026-09-11）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         }
       ],
-      "status": "draft",
-      "updated": "2026-12-02"
+      "status": "reviewed",
+      "updated": "2026-12-05"
     },
     {
       "id": "tax-011",
@@ -4036,17 +4036,17 @@
           "title": "全國法規資料庫：所得稅法（修正日期 2026-09-11）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部臺北國稅局：免稅額及扣除額等（114 年度，更新日期 2025-12-10）",
           "url": "https://www.ntbt.gov.tw/multiplehtml/f4e3899a499b4f05821af5a5afadd2f5",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         }
       ],
-      "status": "draft",
-      "updated": "2026-12-02"
+      "status": "reviewed",
+      "updated": "2026-12-05"
     },
     {
       "id": "tax-012",
@@ -4066,17 +4066,17 @@
           "title": "全國法規資料庫：所得稅法（修正日期 2026-09-11）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "全國法規資料庫：稅捐稽徵法（修正日期 2021-12-17）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340001",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         }
       ],
-      "status": "draft",
-      "updated": "2026-12-02"
+      "status": "reviewed",
+      "updated": "2026-12-05"
     },
     {
       "id": "tax-013",
@@ -4096,17 +4096,17 @@
           "title": "全國法規資料庫：稅捐稽徵法（修正日期 2021-12-17）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340001",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "全國法規資料庫：所得稅法（修正日期 2026-09-11）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         }
       ],
-      "status": "draft",
-      "updated": "2026-12-02"
+      "status": "reviewed",
+      "updated": "2026-12-05"
     },
     {
       "id": "tax-014",
@@ -4126,17 +4126,17 @@
           "title": "全國法規資料庫：所得稅法（修正日期 2026-09-11）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "財政部：個人交易105年1月1日以後取得之自住房屋、土地，符合相關規定者，可適用400萬元免稅額租稅優惠（財政部高雄國稅局發布，發布日期 2025-12-09）",
           "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=d3355681d3e646d6bde1eb56a9a8342b",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         }
       ],
-      "status": "draft",
-      "updated": "2026-12-02"
+      "status": "reviewed",
+      "updated": "2026-12-05"
     },
     {
       "id": "tax-015",
@@ -4147,7 +4147,7 @@
         "time": "估計向地方稅務局申請一次，約 30 分鐘",
         "effort": "低"
       },
-      "plain": "房屋稅和地價稅的自住優惠稅率，比一般稅率低很多，但要向房屋或土地所在地的稅捐稽徵機關申請。房屋稅要在開徵 40 日前申請，逾期申請的從次期起適用；地價稅逾期申請的從申請的次年起適用。",
+      "plain": "房屋稅自住稅率是房屋現值 1.2%（其他住家用房屋為 2% 至 4.8%），地價稅自用住宅用地是千分之二（基本稅率千分之十），但要向房屋或土地所在地的稅捐稽徵機關申請。房屋稅要在開徵 40 日前申請，逾期申請的從次期起適用；地價稅逾期申請的從申請的次年起適用。",
       "benefit": "《房屋稅條例》（2024-01-03 修正版）第 5 條第 1 項第 1 款第 1 目：供自住之住家用房屋，稅率為房屋現值 1.2%；本人、配偶及未成年子女於全國僅持有一戶房屋，供自住且房屋現值在一定金額以下者，為 1%。同款第 4 目：其他住家用房屋最低不得少於 2%，最高不得超過 4.8%。第 6 條之 1：房屋稅以每年 2 月末日為納稅義務基準日，於每年 5 月 1 日起至 5 月 31 日止一次徵收。第 7 條第 2 項：使用情形變更應於每期開徵 40 日以前申報；致稅額減少而逾期申報者，自申報之次期開始適用。《土地稅法》（2025-01-24 修正版）第 9 條：自用住宅用地指土地所有權人或其配偶、直系親屬於該地辦竣戶籍登記，且無出租或供營業用之住宅用地。第 17 條第 1 項：自用住宅用地之地價稅按千分之二計徵（都市土地面積未超過 3 公畝部分、非都市土地面積未超過 7 公畝部分）；同條第 3 項：土地所有權人與其配偶及未成年之受扶養親屬適用自用住宅用地稅率者，以一處為限。第 16 條：地價稅基本稅率為千分之十。第 40 條：地價稅於 11 月 1 日起一個月內一次徵收。第 41 條：應於每年地價稅開徵 40 日前提出申請，逾期申請者自申請之次年開始適用；已核定而用途未變更者，以後免再申請。臺中市政府地方稅務局 2026-09-21 新聞稿：房屋從出租改為自住，除實際居住及設籍外，還必須向房屋所在地稅捐稽徵機關申請，才能適用自住用稅率；應於房屋稅開徵 40 日（即 3 月 22 日，遇假日順延）前完成申請，逾期申請者自次期起適用。新北市政府稅捐稽徵處常見問答：地價稅自用住宅用地要在 9 月 22 日前提出申請，逾期申請者自次年始適用。",
       "evidence": "A",
       "caveats": "依臺中市地方稅務局說明，房屋稅自住用稅率還要符合本人、配偶及未成年子女全國合計持有自住房屋在 3 戶以內等條件；1% 稅率的「房屋現值一定金額」由各直轄市、縣（市）政府訂定，各地不同。自住房屋的認定要件依《房屋稅條例》第 5 條第 4 項，本人、配偶或直系親屬應於該屋辦竣戶籍登記且無出租或供營業情形，其他要件由財政部訂定辦法。申請方式與文件以各地方稅務局公告為準。適用特別稅率的原因消滅時（例如出租），依《土地稅法》第 41 條第 2 項應即申報。法令可能修正，以全國法規資料庫的最新條文與財政部、地方稅務局公告為準。個案請諮詢所在地的地方稅務局或會計師、記帳士、地政士等專業人士。",
@@ -4156,29 +4156,29 @@
           "title": "全國法規資料庫：房屋稅條例（修正日期 2024-01-03）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340102",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "全國法規資料庫：土地稅法（修正日期 2025-01-24）",
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340096",
           "type": "法規",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "臺中市政府地方稅務局：房屋改作自住用 申請期限別錯過！中市地稅局一次說明（張貼日 2026-09-21）",
           "url": "https://www.tax.taichung.gov.tw/4499/5084/5176/59588/normalPost",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         },
         {
           "title": "新北市政府稅捐稽徵處：常見問答 地價稅自用住宅用地如何申請？（更新日期 2021-12-30）",
           "url": "https://www.tax.ntpc.gov.tw/cp-2158-1148-b7660-1.html",
           "type": "官方",
-          "checked": "2026-12-02"
+          "checked": "2026-12-05"
         }
       ],
-      "status": "draft",
-      "updated": "2026-12-02"
+      "status": "reviewed",
+      "updated": "2026-12-05"
     }
   ]
 }
